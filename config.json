@@ -1,0 +1,6 @@
+{
+  "supabaseUrl": "https://dqnztwgnfbfkvmhehoop.supabase.co",
+  "supabasePublishableKey": "sb_publishable_giX3ilMNRGE8cnNxzTiEpA_W73AefGc",
+  "tableName": "extended_tasks",
+  "categoryTable": "extended_categories"
+}
