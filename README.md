@@ -5,7 +5,7 @@
 
 - [GitHub Pages application](https://vistula-team-project-71661.github.io/vistula-task-manager-extended/)
 - [Application metadata (info.json)](https://vistula-team-project-71661.github.io/vistula-task-manager-extended/info.json)
-- [Task statistics](https://vistula-team-project-71661.github.io/vistula-task-manager-extended/statistics.html) — available after the incoming contribution is merged.
+- [Task statistics](https://vistula-team-project-71661.github.io/vistula-task-manager-extended/statistics.html)
 
 The app lists, creates, edits, completes, reopens and deletes tasks. Users can create categories, assign and change a task's category, and combine category and completion filters. The browser uses the Supabase REST API directly.
 
@@ -45,5 +45,5 @@ Use the project URL and public publishable key from [config.json](config.json). 
 
 ## Team pull requests
 
-- Incoming statistics PR from the partner: pending.
-- Outgoing statistics PR to the partner's extended repository: pending.
+- [Incoming statistics PR #1 by Kateryna Kalyna (72354)](https://github.com/vistula-team-project-71661/vistula-task-manager-extended/pull/1) — approved and merged.
+- [Outgoing statistics PR #1 by Denys Rybka (71661)](https://github.com/vistula-team-project-72354/vistula-task-manager-extended/pull/1) — open for the partner's review.
